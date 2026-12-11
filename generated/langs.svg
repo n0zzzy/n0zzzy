@@ -32,12 +32,12 @@
 <text x="25" y="32" class="t">most used languages</text>
 <defs><clipPath id="bar"><rect width="445" height="10" rx="5"/></clipPath></defs>
 <g transform="translate(25, 60)">
-  <g clip-path="url(#bar)"><g style="transform-origin: 0 0; animation: grow 1s ease-out"><rect x="0.00" y="0" width="180.30" height="10" fill="#3572A5"/><rect x="180.30" y="0" width="112.30" height="10" fill="#844FBA"/><rect x="292.61" y="0" width="59.09" height="10" fill="#f1e05a"/><rect x="351.69" y="0" width="48.45" height="10" fill="#3178c6"/><rect x="400.14" y="0" width="24.89" height="10" fill="#e34c26"/><rect x="425.04" y="0" width="19.96" height="10" fill="#89e051"/></g></g>
+  <g clip-path="url(#bar)"><g style="transform-origin: 0 0; animation: grow 1s ease-out"><rect x="0.00" y="0" width="179.86" height="10" fill="#3572A5"/><rect x="179.86" y="0" width="112.03" height="10" fill="#844FBA"/><rect x="291.89" y="0" width="58.94" height="10" fill="#f1e05a"/><rect x="350.84" y="0" width="48.33" height="10" fill="#3178c6"/><rect x="399.17" y="0" width="25.92" height="10" fill="#e34c26"/><rect x="425.09" y="0" width="19.91" height="10" fill="#89e051"/></g></g>
 </g>
 <g class="fade" transform="translate(25, 108)">
   <circle cx="5" cy="-4" r="5" fill="#3572A5"/>
   <text x="18" y="0" class="v">Python</text>
-  <text x="200" y="0" class="l" text-anchor="end">40.5%</text>
+  <text x="200" y="0" class="l" text-anchor="end">40.4%</text>
 </g>
 <g class="fade" transform="translate(255, 108)">
   <circle cx="5" cy="-4" r="5" fill="#844FBA"/>
@@ -47,7 +47,7 @@
 <g class="fade" transform="translate(25, 136)">
   <circle cx="5" cy="-4" r="5" fill="#f1e05a"/>
   <text x="18" y="0" class="v">JavaScript</text>
-  <text x="200" y="0" class="l" text-anchor="end">13.3%</text>
+  <text x="200" y="0" class="l" text-anchor="end">13.2%</text>
 </g>
 <g class="fade" transform="translate(255, 136)">
   <circle cx="5" cy="-4" r="5" fill="#3178c6"/>
@@ -57,7 +57,7 @@
 <g class="fade" transform="translate(25, 164)">
   <circle cx="5" cy="-4" r="5" fill="#e34c26"/>
   <text x="18" y="0" class="v">HTML</text>
-  <text x="200" y="0" class="l" text-anchor="end">5.6%</text>
+  <text x="200" y="0" class="l" text-anchor="end">5.8%</text>
 </g>
 <g class="fade" transform="translate(255, 164)">
   <circle cx="5" cy="-4" r="5" fill="#89e051"/>
